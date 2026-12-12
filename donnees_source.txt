@@ -1,0 +1,20 @@
+annee : 2026
+<id adhérent><Date naissance><Département naissance><Code postal naissance><Commune naissance><date inscription>
+*Sport : BADMINTON=Sp0;VOLLEY-BALL=Sp1;FOOTBALL=Sp2;NATATION=Sp3;BASKET=Sp4;ATLETISME=Sp5
+*Langue : ANGLAIS=La0;ITALIEN=La1;ESPAGNOL=La2;ALLEMAND=La3;CHINOIS=La4
+*Créatif : DESSIN=Cr0;CUISINE=Cr1
+5977,août01-2010,morbihan,56000,Vannes,0409
+	Sp0 F2
+	Sp3 F4
+	La0 F1
+5511,janvier12-2011,morbihan,56000,Vannes,0409
+	Sp0 F1
+	Cr0 F1
+4354,septembre06-2009,ain,01000,Bourg-en-Bresse,0509
+	La2 F2
+4454,mars14-2011,ardèche,07430,Saint-Cyr,0609
+	Sp5 F3
+5901,mai08-2012,ille-et-Vilaine,35000,Rennes,1009
+	Sp4 F2
+	La0 F3
+	Cr1 F1

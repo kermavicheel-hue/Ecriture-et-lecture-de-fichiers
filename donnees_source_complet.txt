@@ -1,0 +1,385 @@
+annee : 2026
+[id adhérent][Date naissance][Département naissance][Code postal naissance][Commune naissance][date inscription]
+*Sport : BADMINTON=Sp0;VOLLEY-BALL=Sp1;FOOTBALL=Sp2;NATATION=Sp3;BASKET=Sp4;ATLETISME=Sp5
+*Langue : ANGLAIS=La0;ITALIEN=La1;ESPAGNOL=La2;ALLEMAND=La3;CHINOIS=La4
+*Créatif : DESSIN=Cr0;CUISINE=Cr1
+4723,avril02-2008,finistère,22000,Saint-Brieuc,0409
+	Sp2 F5
+	La1 F2
+	Cr1 F1
+4537,février26-2014,Calvados,14000,Caen,1309
+	Sp3 F1
+	La1 F4
+5813,février19-2015,ille-et-Vilaine,35000,Rennes,1709
+	Sp0 F2
+	La1 F1
+5434,avril04-2012,morbihan,56100,Lorient,0709
+	Sp1 F1
+5721,août30-2013,morbihan,56000,Vannes,0709
+	Sp3 F1
+5462,septembre03-2015,morbihan,56000,Vannes,0509
+	Sp5 F4
+	Sp2 F6
+	Cr0 F2
+4511,mai19-2013,morbihan,56000,Vannes,1509
+	Sp0 F5
+	Sp4 F1
+	La2 F4
+5898,juin26-2011,morbihan,56100,Lorient,0909
+	La0 F1
+4967,décembre27-2008,morbihan,56000,Vannes,1609
+	Sp2 F2
+4966,août16-2009,morbihan,56000,Vannes,1709
+	La0 F4
+4869,février12-2010,morbihan,56000,Vannes,1509
+	Cr1 F4
+5617,mai28-2012,ille-et-Vilaine,35000,Rennes,0709
+	Sp0 F2
+	La0 F5
+	Cr0 F1
+5998,novembre25-2008,morbihan,56000,Vannes,0809
+	La3 F2
+5997,avril18-2014,morbihan,56000,Vannes,1309
+	Cr1 F1
+5737,novembre19-2015,morbihan,56000,Vannes,1609
+	Sp1 F2
+5476,mai22-2015,morbihan,56000,Vannes,1309
+	Sp1 F6
+	Sp4 F1
+4159,janvier17-2014,morbihan,56000,Vannes,1809
+	Cr1 F2
+5920,septembre09-2011,morbihan,56000,Vannes,1009
+	Sp0 F1
+	La4 F3
+5624,décembre23-2015,morbihan,56000,Vannes,0909
+	Sp0 F1
+5855,février9-2010,morbihan,56100,Lorient,1809
+	Sp3 F3
+	Sp1 F4
+	La0 F2
+5643,août08-2009,finistère,22000,Saint-Brieuc,0709
+	Cr1 F2
+5812,décembre10-2013,morbihan,56000,Vannes,1709
+	Sp5 F6
+5615,septembre09-2011,morbihan,56100,Lorient,0909
+	Cr1 F2
+4331,janvier18-2010,morbihan,56100,Lorient,1609
+	Sp1 F2
+	Sp3 F6
+5090,février10-2011,morbihan,56000,Vannes,0709
+	Sp4 F1
+5948,juin21-2009,morbihan,56100,Lorient,1709
+	Sp5 F6
+	Sp2 F2
+4875,janvier11-2010,morbihan,56000,Vannes,1309
+	Cr0 F1
+5252,avril07-2008,morbihan,56000,Vannes,0409
+	La1 F4
+5628,août25-2013,morbihan,56000,Vannes,1509
+	Sp0 F6
+4196,juillet11-2014,morbihan,56000,Vannes,0909
+	La1 F3
+	Cr0 F2
+4443,juillet30-2010,ille-et-Vilaine,35000,Rennes,1309
+	Sp0 F4
+	Sp2 F6
+	La2 F1
+5629,novembre07-2014,morbihan,56000,Vannes,0709
+	Sp4 F1
+5554,avril24-2009,Calvados,14000,Caen,1409
+	Sp4 F3
+5503,février25-2010,morbihan,56000,Vannes,0509
+	Sp0 F5
+4218,janvier06-2011,Calvados,14000,Caen,1209
+	Sp3 F4
+	La4 F3
+4362,septembre15-2014,morbihan,56100,Lorient,0509
+	Sp3 F3
+	La2 F2
+	Cr0 F4
+5683,juin14-2012,morbihan,56000,Vannes,1409
+	Sp1 F1
+	La4 F2
+5768,janvier06-2009,morbihan,56000,Vannes,1009
+	Sp5 F4
+	La2 F5
+4122,mai15-2011,finistère,22000,Saint-Brieuc,1109
+	Sp0 F3
+	La4 F5
+4747,avril26-2014,morbihan,56100,Lorient,0809
+	Sp2 F4
+	Sp5 F6
+5591,septembre18-2015,Calvados,14000,Caen,0809
+	Sp0 F6
+	La0 F4
+4975,mars08-2012,morbihan,56000,Vannes,0909
+	Sp3 F6
+4969,janvier04-2012,Calvados,14000,Caen,1109
+	Sp4 F5
+	Sp0 F4
+5210,octobre25-2015,morbihan,56000,Vannes,0809
+	La4 F1
+5732,mars23-2011,morbihan,56100,Lorient,0709
+	La3 F3
+4055,octobre30-2013,morbihan,56000,Vannes,1109
+	Sp1 F3
+5751,novembre01-2011,morbihan,56100,Lorient,0609
+	Sp4 F5
+4616,juin03-2011,morbihan,56000,Vannes,1609
+	Sp2 F3
+	La3 F4
+5093,avril15-2010,Calvados,14000,Caen,1009
+	Sp0 F3
+	Sp1 F5
+	Cr0 F2
+4302,mars17-2014,finistère,22000,Saint-Brieuc,1509
+	Sp4 F1
+	Sp0 F4
+4874,août15-2015,morbihan,56000,Vannes,0509
+	Sp3 F1
+	Sp4 F2
+	La4 F3
+4779,avril25-2014,morbihan,56000,Vannes,1009
+	Sp4 F2
+	Sp3 F4
+	La4 F5
+4890,juillet19-2012,finistère,22000,Saint-Brieuc,0809
+	Cr0 F6
+4483,mai14-2008,morbihan,56000,Vannes,1209
+	Sp0 F3
+	Sp3 F4
+5195,novembre16-2009,morbihan,56100,Lorient,1209
+	Sp2 F5
+	La4 F4
+5395,juin03-2010,morbihan,56000,Vannes,1009
+	Cr0 F1
+5775,avril23-2009,morbihan,56000,Vannes,0909
+	La3 F1
+	Cr1 F2
+5681,février14-2011,morbihan,56100,Lorient,1709
+	La0 F3
+5405,septembre26-2014,morbihan,56100,Lorient,1709
+	La3 F1
+5876,octobre01-2015,finistère,22000,Saint-Brieuc,0409
+	Sp1 F5
+	Sp4 F1
+	La0 F6
+4734,novembre04-2010,morbihan,56100,Lorient,1609
+	Sp3 F1
+	Sp5 F4
+5392,novembre14-2011,morbihan,56000,Vannes,1109
+	Sp1 F6
+	La1 F3
+	Cr0 F1
+4550,avril15-2008,morbihan,56000,Vannes,0609
+	Sp4 F5
+	Sp0 F6
+4885,mai28-2011,morbihan,56000,Vannes,1309
+	Sp0 F6
+	La0 F4
+	Cr0 F1
+5879,mars20-2014,Calvados,14000,Caen,0809
+	Sp2 F5
+4868,juillet23-2008,ille-et-Vilaine,35000,Rennes,1809
+	La0 F4
+	Cr0 F1
+5281,février08-2014,morbihan,56000,Vannes,1409
+	La0 F1
+4184,mai25-2011,morbihan,56000,Vannes,1309
+	Sp2 F5
+4417,juin24-2008,morbihan,56000,Vannes,0509
+	Sp1 F1
+	Sp5 F4
+5796,novembre24-2014,ille-et-Vilaine,35000,Rennes,1309
+	Sp4 F5
+	La1 F3
+4650,février28-2008,morbihan,56000,Vannes,0409
+	La3 F1
+5437,novembre26-2009,Calvados,14000,Caen,0809
+	Cr0 F3
+4919,juin01-2011,morbihan,56000,Vannes,1709
+	Cr1 F1
+5972,octobre09-2009,morbihan,56100,Lorient,0509
+	Sp1 F2
+4367,février16-2011,morbihan,56000,Vannes,1809
+	Cr1 F6
+4031,juin06-2012,morbihan,56000,Vannes,1109
+	Cr0 F6
+5265,mars20-2015,morbihan,56000,Vannes,0609
+	Sp2 F2
+	La3 F1
+	Cr0 F4
+4000,février16-2008,morbihan,56000,Vannes,1509
+	Cr0 F1
+4972,juillet18-2011,morbihan,56100,Lorient,1809
+	Sp2 F3
+4347,juin11-2011,morbihan,56100,Lorient,0709
+	Sp4 F5
+5432,août07-2011,morbihan,56000,Vannes,1009
+	La0 F4
+5040,novembre29-2008,morbihan,56000,Vannes,1309
+	Sp4 F2
+	La1 F5
+5508,septembre30-2013,ille-et-Vilaine,35000,Rennes,1209
+	Sp1 F1
+5169,juillet13-2012,morbihan,56000,Vannes,0609
+	Sp3 F2
+	Cr1 F1
+4083,juillet17-2010,morbihan,56000,Vannes,0809
+	La1 F4
+	Cr0 F1
+4454,novembre24-2010,Calvados,14000,Caen,1609
+	Sp1 F1
+5976,novembre17-2009,morbihan,56100,Lorient,1009
+	Sp2 F6
+	Sp0 F4
+	La0 F1
+5470,août17-2012,morbihan,56000,Vannes,1009
+	Sp2 F3
+5446,novembre02-2011,morbihan,56000,Vannes,1509
+	Cr1 F4
+4536,septembre06-2009,ille-et-Vilaine,35000,Rennes,1709
+	La4 F1
+4440,juin20-2008,morbihan,56000,Vannes,1609
+	Sp2 F6
+	La4 F4
+4277,octobre22-2011,morbihan,56000,Vannes,1709
+	Sp4 F4
+	La4 F2
+5333,août13-2014,morbihan,56000,Vannes,0809
+	Sp2 F2
+4655,février24-2008,finistère,22000,Saint-Brieuc,1709
+	La0 F3
+4449,octobre21-2010,morbihan,56100,Lorient,0509
+	La3 F3
+5332,décembre14-2008,ille-et-Vilaine,35000,Rennes,1509
+	Cr0 F1
+4188,avril07-2012,morbihan,56000,Vannes,0809
+	Sp2 F2
+5366,novembre19-2015,morbihan,56000,Vannes,0409
+	La4 F4
+4201,janvier24-2011,finistère,22000,Saint-Brieuc,0909
+	Sp1 F2
+	La3 F4
+5428,septembre10-2009,morbihan,56000,Vannes,1009
+	Sp4 F1
+5220,novembre20-2012,ille-et-Vilaine,35000,Rennes,1709
+	Sp0 F4
+5296,janvier29-2011,morbihan,56000,Vannes,1009
+	Sp2 F3
+	La1 F1
+	Cr0 F2
+4812,septembre05-2015,morbihan,56000,Vannes,1309
+	Sp2 F3
+	Sp5 F6
+	La1 F5
+5756,février06-2013,morbihan,56000,Vannes,1209
+	Sp0 F4
+	Cr1 F2
+5518,novembre24-2010,morbihan,56000,Vannes,1509
+	Sp3 F4
+	La2 F1
+5427,décembre03-2012,morbihan,56100,Lorient,1009
+	Sp2 F3
+5084,janvier02-2014,morbihan,56000,Vannes,1209
+	Sp3 F3
+	La4 F2
+5569,juin19-2008,ille-et-Vilaine,35000,Rennes,0609
+	Sp2 F2
+	La3 F5
+5908,novembre29-2009,ille-et-Vilaine,35000,Rennes,0909
+	Sp4 F4
+	La3 F2
+5247,octobre30-2010,morbihan,56000,Vannes,1009
+	Sp2 F5
+5509,janvier19-2015,morbihan,56100,Lorient,1809
+	Sp0 F1
+	Sp2 F5
+	La3 F2
+5401,mai30-2010,ille-et-Vilaine,35000,Rennes,0909
+	Sp3 F2
+	La3 F4
+4022,décembre26-2008,ille-et-Vilaine,35000,Rennes,0809
+	Sp5 F1
+	Sp2 F5
+	La4 F4
+	Cr1 F2
+4935,août13-2011,Calvados,14000,Caen,1509
+	Cr0 F5
+4047,avril20-2008,morbihan,56000,Vannes,0609
+	Sp0 F4
+	Sp5 F3
+4901,septembre10-2009,morbihan,56100,Lorient,1009
+	Sp1 F5
+	Sp5 F6
+4611,juin20-2013,finistère,22000,Saint-Brieuc,1209
+	La4 F2
+4775,novembre28-2014,morbihan,56000,Vannes,0409
+	Sp4 F4
+4289,avril28-2008,morbihan,56000,Vannes,0909
+	Sp2 F5
+	La3 F3
+4769,mai06-2015,morbihan,56000,Vannes,1709
+	La1 F4
+5541,juin17-2015,morbihan,56100,Lorient,1309
+	Sp4 F4
+5744,mars14-2012,morbihan,56000,Vannes,1409
+	Sp1 F2
+	Sp5 F1
+	Cr0 F4
+5456,novembre09-2014,morbihan,56000,Vannes,0909
+	Sp4 F1
+5118,juillet30-2011,morbihan,56000,Vannes,1409
+	Sp3 F4
+5639,janvier13-2013,morbihan,56100,Lorient,1009
+	La1 F3
+4253,juin18-2015,morbihan,56000,Vannes,0409
+	Cr0 F2
+4199,mars29-2009,morbihan,56100,Lorient,0409
+	Sp1 F4
+	La4 F3
+4524,février26-2015,Calvados,14000,Caen,0609
+	Sp3 F4
+	Sp1 F3
+	La2 F2
+5704,mars30-2014,morbihan,56000,Vannes,1809
+	Sp2 F5
+	Sp4 F6
+	La0 F1
+4743,octobre10-2008,morbihan,56000,Vannes,1609
+	Sp4 F1
+	Sp2 F5
+	La3 F4
+5689,avril24-2012,morbihan,56100,Lorient,0809
+	Cr0 F6
+4746,mars20-2014,Calvados,14000,Caen,0909
+	La0 F1
+4686,octobre30-2009,morbihan,56000,Vannes,1509
+	Cr0 F2
+5020,septembre26-2015,morbihan,56000,Vannes,0809
+	Sp1 F1
+5001,avril05-2013,morbihan,56100,Lorient,1309
+	La4 F4
+5000,juillet07-2011,finistère,22000,Saint-Brieuc,1809
+	Sp3 F1
+	La2 F2
+4994,août23-2011,morbihan,56100,Lorient,1209
+	Sp0 F5
+	La3 F4
+	Cr0 F1
+5630,janvier06-2008,Calvados,14000,Caen,0409
+	Sp3 F2
+5292,décembre24-2008,morbihan,56000,Vannes,0809
+	Sp4 F3
+	La2 F5
+	Cr1 F1
+4931,novembre12-2015,morbihan,56000,Vannes,0609
+	Cr1 F3
+4725,juin25-2010,finistère,22000,Saint-Brieuc,1209
+	Cr0 F2
+5089,avril26-2015,morbihan,56100,Lorient,1609
+	La4 F4
+5316,mai04-2011,morbihan,56000,Vannes,0909
+	Sp1 F3
+4342,août14-2008,morbihan,56100,Lorient,0409
+	Cr1 F3
